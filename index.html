@@ -225,7 +225,7 @@ manager.onProgress = (url, loaded, total) => {
 };
 
 const loader = new GLTFLoader(manager);
-loader.load('plaid.glb?v=20261201-3', (gltf) => {
+loader.load('plaid.glb?v=20261203-1', (gltf) => {
   const model = gltf.scene;
   model.traverse((o) => {
     if (o.isMesh) {
